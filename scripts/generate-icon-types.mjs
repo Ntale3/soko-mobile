@@ -5,9 +5,9 @@ import { fileURLToPath } from "url";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const iconsDir = path.resolve(__dirname, "../src/assets/icons");
-const typesDir = path.resolve(__dirname, "../src/types");
-const componentDir = path.resolve(__dirname, "../src/components/icon");
+const iconsDir = path.resolve(__dirname, "../assets/icons");
+const typesDir = path.resolve(__dirname, "../types");
+const componentDir = path.resolve(__dirname, "../components/icon");
 const typesFile = path.resolve(typesDir, "icons.ts");
 const iconMapFile = path.resolve(componentDir, "icon-map.ts");
 
